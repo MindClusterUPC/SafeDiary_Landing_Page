@@ -3,8 +3,8 @@
  * MindCluster
  */
 
-import { es } from './es.js';
-import { en } from './en.js';
+import { es } from './es.js?v=20261204';
+import { en } from './en.js?v=20261204';
 
 const dictionaries = { es, en };
 const STORAGE_KEY = 'safediary_lang';
@@ -48,10 +48,12 @@ export function setLanguage(lang) {
 
   document.documentElement.lang = lang;
 
-  // Actualizar textos simples con data-i18n
+  const dict = getCurrentDict();
+
+  // Actualizar textos simples con data-i18n (sin pisar con claves faltantes)
   document.querySelectorAll('[data-i18n]').forEach((element) => {
     const key = element.getAttribute('data-i18n');
-    const value = t(key);
+    const value = dict[key];
     if (typeof value === 'string') {
       element.textContent = value;
     }
