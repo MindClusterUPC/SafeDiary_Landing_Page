@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeDiary • Descargas</title>
+  <meta name="description" content="Descarga las aplicaciones de SafeDiary para pacientes y psicólogos desde Firebase App Distribution.">
+  <meta name="theme-color" content="#01284B">
+
+  <link rel="icon" type="image/jpeg" href="../assets/images/safediary-logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/landing-refresh.css">
+  <style>
+    .downloads-hero {
+      padding: 8.5rem 0 3rem;
+      background: linear-gradient(180deg, #F3F6FA 0%, #FFFFFF 100%);
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .downloads-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-primary, #01284B);
+      margin-bottom: 1.25rem;
+      text-decoration: none;
+    }
+    .downloads-back:hover {
+      text-decoration: underline;
+    }
+    .downloads-title {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      font-weight: 800;
+      color: #01284B;
+      letter-spacing: -0.025em;
+      margin: 0.75rem 0 0.9rem;
+    }
+    .downloads-subtitle {
+      max-width: 44rem;
+      color: #475569;
+      font-size: 1.05rem;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .downloads-section {
+      padding: 3.5rem 0 5rem;
+    }
+    .downloads-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+      margin-bottom: 2.5rem;
+    }
+    .download-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 1.25rem;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      box-shadow: 0 10px 30px -18px rgba(1, 40, 75, 0.25);
+    }
+    .download-card__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .download-card__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: #E6F4F1;
+      color: #006B5F;
+    }
+    .download-card__version {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #01284B;
+      background: #F1F5F9;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+    }
+    .download-card__title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #01284B;
+      margin: 0;
+    }
+    .download-card__pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      color: #64748B;
+      margin: -0.4rem 0 0;
+    }
+    .download-card__desc {
+      color: #334155;
+      line-height: 1.6;
+      margin: 0;
+      flex: 1;
+    }
+    .download-card__list {
+      margin: 0;
+      padding-left: 1.2rem;
+      color: #475569;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .download-card__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+    .download-card__actions .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+    }
+    .downloads-note {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 1rem;
+      padding: 1.5rem 1.75rem;
+      color: #334155;
+    }
+    .downloads-note h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #01284B;
+      margin: 0 0 0.65rem;
+    }
+    .downloads-note ol {
+      margin: 0;
+      padding-left: 1.25rem;
+      line-height: 1.65;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <main>
+    <section class="downloads-hero">
+      <div class="container">
+        <a class="downloads-back" href="../index.html" data-i18n="downloadsBack">← Volver al inicio</a>
+        <span class="hero__eyebrow" data-i18n="downloadsEyebrow">FIREBASE APP DISTRIBUTION · ANDROID APK</span>
+        <h1 class="downloads-title" data-i18n="downloadsTitle">Descarga las aplicaciones de SafeDiary</h1>
+        <p class="downloads-subtitle" data-i18n="downloadsSubtitle">
+          Accede a las versiones oficiales de prueba de SafeDiary para pacientes y SafeDiary Clinical para psicólogos, conectadas al backend de producción.
+        </p>
+      </div>
+    </section>
+
+    <section class="container downloads-section">
+      <div class="downloads-grid">
+        <article class="download-card">
+          <div class="download-card__top">
+            <span class="download-card__badge" data-i18n="downloadsPatientRole">Para pacientes</span>
+            <span class="download-card__version">v0.4.0 · Android</span>
+          </div>
+          <h2 class="download-card__title" data-i18n="downloadsPatientTitle">SafeDiary (Android Nativo)</h2>
+          <p class="download-card__pkg">com.mindcluster.safediary</p>
+          <p class="download-card__desc" data-i18n="downloadsPatientDesc">
+            Diario emocional offline-first, asistente Diarito con conversación de voz en vivo y memoria entre sesiones, rutinas de bienestar y control de acceso clínico.
+          </p>
+          <ul class="download-card__list">
+            <li data-i18n="downloadsPatientItem1">Diario privado con guardado automático sin duplicados.</li>
+            <li data-i18n="downloadsPatientItem2">Dictado por voz y modo de voz fluida en vivo con Diarito.</li>
+            <li data-i18n="downloadsPatientItem3">Coordinación de citas, pagos en Stripe y permiso revocable.</li>
+          </ul>
+          <div class="download-card__actions">
+            <a
+              href="https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:bf2c2c9ba38c9067bfd8ba/releases/3varumnhlm6ko"
+              class="btn btn--primary"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span class="material-symbols-outlined" aria-hidden="true">download</span>
+              <span data-i18n="downloadsFirebaseBtn">Descargar en Firebase</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="download-card">
+          <div class="download-card__top">
+            <span class="download-card__badge" data-i18n="downloadsClinicalRole">Para psicólogos</span>
+            <span class="download-card__version">v1.0.0 · Flutter</span>
+          </div>
+          <h2 class="download-card__title" data-i18n="downloadsClinicalTitle">SafeDiary Clinical (Flutter)</h2>
+          <p class="download-card__pkg">com.mindcluster.safediary_clinical</p>
+          <p class="download-card__desc" data-i18n="downloadsClinicalDesc">
+            Espacio profesional para psicólogos verificados: configuración guiada de perfil, agenda y disponibilidad, propuestas de horario, videollamadas y contexto autorizado.
+          </p>
+          <ul class="download-card__list">
+            <li data-i18n="downloadsClinicalItem1">Onboarding de 4 pasos con validación de credenciales.</li>
+            <li data-i18n="downloadsClinicalItem2">Agenda rápida, propuestas por minutos y cierre de sesión.</li>
+            <li data-i18n="downloadsClinicalItem3">Vista autorizada del perfil IA y notas compartidas del paciente.</li>
+          </ul>
+          <div class="download-card__actions">
+            <a
+              href="https://appdistribution.firebase.google.com/testerapps/1:881594807247:android:1bc546f68a73d18dbfd8ba/releases/0gf2v30ma99m0"
+              class="btn btn--primary"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span class="material-symbols-outlined" aria-hidden="true">download</span>
+              <span data-i18n="downloadsFirebaseBtn">Descargar en Firebase</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="downloads-note">
+        <h2 data-i18n="downloadsGuideTitle">Cómo instalar desde Firebase App Distribution</h2>
+        <ol>
+          <li data-i18n="downloadsGuideStep1">Abre el enlace de descarga desde tu teléfono Android e inicia sesión con tu cuenta autorizada de tester.</li>
+          <li data-i18n="downloadsGuideStep2">Si es tu primera vez, instala Firebase App Tester cuando el portal te lo solicite o descarga directamente el APK.</li>
+          <li data-i18n="downloadsGuideStep3">Permite la instalación desde el origen correspondiente para instalar SafeDiary y SafeDiary Clinical como aplicaciones independientes.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script type="module" src="../assets/js/downloads.js"></script>
+</body>
+</html>

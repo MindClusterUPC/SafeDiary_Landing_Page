@@ -23,6 +23,9 @@ export async function loadSharedComponents(options = {}) {
         const section = link.getAttribute('data-section');
         link.href = isSubfolder ? `${prefix}index.html#${section}` : `#${section}`;
       });
+      headerContainer.querySelectorAll('.nav-downloads-link').forEach((link) => {
+        link.href = `${prefix}downloads/`;
+      });
 
       // Manejo del menú móvil
       const mobileBtn = headerContainer.querySelector('#mobileMenuBtn');
@@ -52,7 +55,9 @@ export async function loadSharedComponents(options = {}) {
       footerContainer.innerHTML = html;
 
       const termsLink = footerContainer.querySelector('.footer-terms-link');
-      if (termsLink) termsLink.href = isSubfolder ? 'terms.html' : 'pages/terms.html';
+      if (termsLink) termsLink.href = `${prefix}pages/terms.html`;
+      const downloadsFooterLink = footerContainer.querySelector('.footer-downloads-link');
+      if (downloadsFooterLink) downloadsFooterLink.href = `${prefix}downloads/`;
       const footerLogo = footerContainer.querySelector('.footer-brand img');
       if (footerLogo) footerLogo.src = `${prefix}assets/images/safediary-logo.jpeg`;
     }

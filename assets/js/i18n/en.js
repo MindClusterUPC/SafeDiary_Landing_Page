@@ -13,6 +13,7 @@ export const en = {
   navPlans: "Plans",
   navTeam: "Team",
   navFaq: "FAQ",
+  navDownloads: "Downloads",
   btnStartJournal: "Start my journal",
   btnSeeApp: "See the app",
 
@@ -390,5 +391,28 @@ export const en = {
       title: "5. Modifications and Updates",
       content: "MindCluster reserves the right to update these terms to reflect feature evolutions or regulatory requirements. Any notable update will be communicated directly through the platform."
     }
-  ]
+  ],
+
+  // Downloads Page
+  downloadsBack: "← Back to home",
+  downloadsEyebrow: "FIREBASE APP DISTRIBUTION · ANDROID APK",
+  downloadsTitle: "Download the SafeDiary applications",
+  downloadsSubtitle: "Access the official test releases of SafeDiary for patients and SafeDiary Clinical for psychologists, connected to the production backend.",
+  downloadsPatientRole: "For patients",
+  downloadsPatientTitle: "SafeDiary (Native Android)",
+  downloadsPatientDesc: "Offline-first emotional journal, Diarito assistant with live voice conversation and cross-chat memory, wellness routines, and clinical sharing control.",
+  downloadsPatientItem1: "Private journal with deduplicated auto-save and remote sync.",
+  downloadsPatientItem2: "Voice dictation and hands-free live voice mode with Diarito.",
+  downloadsPatientItem3: "Appointment coordination, Stripe payments, and revocable consent.",
+  downloadsClinicalRole: "For psychologists",
+  downloadsClinicalTitle: "SafeDiary Clinical (Flutter)",
+  downloadsClinicalDesc: "Professional workspace for verified psychologists: guided profile onboarding, schedule and availability, time proposals, video sessions, and authorized context.",
+  downloadsClinicalItem1: "4-step onboarding with credential validation guidance.",
+  downloadsClinicalItem2: "Quick schedule setup, minute-level proposals, and session closure.",
+  downloadsClinicalItem3: "Authorized view of the patient's AI profile and shared notes.",
+  downloadsFirebaseBtn: "Download on Firebase",
+  downloadsGuideTitle: "How to install from Firebase App Distribution",
+  downloadsGuideStep1: "Open the download link from your Android phone and sign in with your authorized tester account.",
+  downloadsGuideStep2: "If it is your first time, install Firebase App Tester when prompted or download the APK directly.",
+  downloadsGuideStep3: "Allow installation from that source to install SafeDiary and SafeDiary Clinical as separate apps."
 };
