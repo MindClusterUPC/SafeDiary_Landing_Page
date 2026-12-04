@@ -16,6 +16,14 @@ export const en = {
   navDownloads: "Downloads",
   btnStartJournal: "Start my journal",
   btnSeeApp: "See the app",
+  btnDownloadApp: "Download app",
+  ctaConcurrent: "Download app",
+  ctaRationalTitle: "Start free, with no cards or commitments",
+  ctaRationalDesc: "Try the offline-first journal, Diarito voice chat, and verified directory directly on Android.",
+  ctaRationalBtn: "Download APK directly",
+  ctaEmotionalTitle: "Take a breath and start listening to yourself today.",
+  ctaEmotionalDesc: "Your safe space is one tap away: write how you feel at your own pace and get support whenever you need it.",
+  ctaEmotionalBtn: "Download SafeDiary",
 
   // Hero Section
   heroBadge: "EMOTIONAL JOURNAL · PROFESSIONAL CARE",
@@ -410,9 +418,10 @@ export const en = {
   downloadsClinicalItem1: "4-step onboarding with credential validation guidance.",
   downloadsClinicalItem2: "Quick schedule setup, minute-level proposals, and session closure.",
   downloadsClinicalItem3: "Authorized view of the patient's AI profile and shared notes.",
-  downloadsFirebaseBtn: "Download on Firebase",
-  downloadsGuideTitle: "How to install from Firebase App Distribution",
-  downloadsGuideStep1: "Open the download link from your Android phone and sign in with your authorized tester account.",
-  downloadsGuideStep2: "If it is your first time, install Firebase App Tester when prompted or download the APK directly.",
-  downloadsGuideStep3: "Allow installation from that source to install SafeDiary and SafeDiary Clinical as separate apps."
+  downloadsDirectBtn: "Download APK directly",
+  downloadsFirebaseAltBtn: "Firebase Tester",
+  downloadsGuideTitle: "How to install on Android (no extra account)",
+  downloadsGuideStep1: "Tap \"Download APK directly\" to download the installer immediately from GitHub Releases without signing in.",
+  downloadsGuideStep2: "Open the downloaded .apk file from your notifications or Downloads folder and allow installation from that source.",
+  downloadsGuideStep3: "SafeDiary and SafeDiary Clinical use separate package IDs and can be installed side by side on the same phone (also available on Firebase Tester)."
 };

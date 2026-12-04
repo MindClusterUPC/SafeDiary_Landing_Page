@@ -16,6 +16,14 @@ export const es = {
   navDownloads: "Descargas",
   btnStartJournal: "Comenzar mi diario",
   btnSeeApp: "Ver la app",
+  btnDownloadApp: "Descargar app",
+  ctaConcurrent: "Descargar app",
+  ctaRationalTitle: "Empieza gratis, sin compromisos ni tarjetas",
+  ctaRationalDesc: "Prueba el diario offline-first, Diarito por voz y el directorio verificado directamente en Android.",
+  ctaRationalBtn: "Descargar APK directo",
+  ctaEmotionalTitle: "Date un respiro y empieza a escucharte hoy.",
+  ctaEmotionalDesc: "Tu espacio seguro está a un toque: escribe lo que sientes a tu ritmo y acompaña tu proceso cuando lo necesites.",
+  ctaEmotionalBtn: "Descargar SafeDiary",
 
   // Hero Section
   heroBadge: "DIARIO EMOCIONAL · ATENCIÓN PROFESIONAL",
@@ -410,9 +418,10 @@ export const es = {
   downloadsClinicalItem1: "Onboarding de 4 pasos con validación de credenciales.",
   downloadsClinicalItem2: "Agenda rápida, propuestas por minutos y cierre de sesión.",
   downloadsClinicalItem3: "Vista autorizada del perfil IA y notas compartidas del paciente.",
-  downloadsFirebaseBtn: "Descargar en Firebase",
-  downloadsGuideTitle: "Cómo instalar desde Firebase App Distribution",
-  downloadsGuideStep1: "Abre el enlace de descarga desde tu teléfono Android e inicia sesión con tu cuenta autorizada de tester.",
-  downloadsGuideStep2: "Si es tu primera vez, instala Firebase App Tester cuando el portal te lo solicite o descarga directamente el APK.",
-  downloadsGuideStep3: "Permite la instalación desde el origen correspondiente para instalar SafeDiary y SafeDiary Clinical como aplicaciones independientes."
+  downloadsDirectBtn: "Descargar APK directo",
+  downloadsFirebaseAltBtn: "Firebase Tester",
+  downloadsGuideTitle: "Cómo instalar en Android (sin cuenta adicional)",
+  downloadsGuideStep1: "Pulsa \"Descargar APK directo\" para bajar el instalador inmediatamente desde GitHub Releases sin iniciar sesión.",
+  downloadsGuideStep2: "Abre el archivo .apk descargado desde tus notificaciones o la carpeta Descargas y permite instalar aplicaciones de esa fuente.",
+  downloadsGuideStep3: "SafeDiary y SafeDiary Clinical usan identificadores distintos y pueden instalarse en paralelo en el mismo teléfono (también disponibles en Firebase Tester)."
 };
