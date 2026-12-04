@@ -86,43 +86,16 @@
       </div>
     </section>
 
-    <section class="section section--white video-carousel" id="about-product" aria-labelledby="videoCarouselTitle">
+    <section class="section section--white video-carousel" id="about-product" aria-labelledby="productVideoTitle">
       <div class="container">
-        <div class="video-carousel__inner" id="about-team">
-          <h2 class="section-title video-carousel__title" id="videoCarouselTitle" data-i18n="videoCarouselTitle">SafeDiary en video</h2>
-
-          <div class="video-carousel__navigation" hidden>
-            <button type="button" class="app-preview__arrow video-carousel__arrow" data-video-step="-1" aria-labelledby="previousVideoLabel">
-              <span aria-hidden="true">←</span>
-              <span class="video-carousel__sr-only" id="previousVideoLabel" data-i18n="videoPrevious">Video anterior</span>
-            </button>
-            <div class="video-carousel__tabs" role="tablist" aria-labelledby="videoCarouselTitle">
-              <button type="button" role="tab" id="productVideoTab" aria-controls="productVideoPanel" aria-selected="true" data-i18n="videoProductTab">Producto</button>
-              <button type="button" role="tab" id="teamVideoTab" aria-controls="teamVideoPanel" aria-selected="false" tabindex="-1" data-i18n="videoTeamTab">Equipo</button>
-            </div>
-            <button type="button" class="app-preview__arrow video-carousel__arrow" data-video-step="1" aria-labelledby="nextVideoLabel">
-              <span aria-hidden="true">→</span>
-              <span class="video-carousel__sr-only" id="nextVideoLabel" data-i18n="videoNext">Video siguiente</span>
-            </button>
-          </div>
-          <p class="video-carousel__sr-only" role="status" lang="en"></p>
-
-          <div class="video-carousel__slide" id="productVideoPanel" role="tabpanel" aria-labelledby="productVideoTab">
+        <div class="video-carousel__inner">
+          <div class="video-carousel__slide" id="productVideoPanel">
             <video controls playsinline preload="none" width="1920" height="1080" poster="assets/videos/about-the-product.jpg?v=2" aria-labelledby="productVideoTitle">
               <source src="assets/videos/about-the-product.mp4?v=2" type="video/mp4">
               <p data-i18n="videoFallback">Tu navegador no admite la reproducción de este video.</p>
             </video>
             <h3 id="productVideoTitle" lang="en">About the Product</h3>
             <p data-i18n="aboutProductDesc">Una demostración del producto y sus funciones.</p>
-          </div>
-
-          <div class="video-carousel__slide" id="teamVideoPanel" role="tabpanel" aria-labelledby="teamVideoTab">
-            <video controls playsinline preload="none" width="1280" height="720" poster="assets/videos/about-the-team.jpg" aria-labelledby="teamVideoTitle">
-              <source src="assets/videos/about-the-team.mp4" type="video/mp4">
-              <p data-i18n="videoFallback">Tu navegador no admite la reproducción de este video.</p>
-            </video>
-            <h3 id="teamVideoTitle" lang="en">About the Team</h3>
-            <p data-i18n="aboutTeamDesc">El equipo de MindCluster comparte sus aprendizajes durante el desarrollo de SafeDiary.</p>
           </div>
         </div>
       </div>
@@ -454,6 +427,17 @@
             Pulsa en cada perfil para conocer su rol en el proyecto.
           </span>
         </div>
+
+        <div class="video-carousel__inner" id="about-team" style="margin-top: 2.5rem;">
+          <div class="video-carousel__slide" id="teamVideoPanel">
+            <video controls playsinline preload="none" width="1280" height="720" poster="assets/videos/about-the-team.jpg" aria-labelledby="teamVideoTitle">
+              <source src="assets/videos/about-the-team.mp4" type="video/mp4">
+              <p data-i18n="videoFallback">Tu navegador no admite la reproducción de este video.</p>
+            </video>
+            <h3 id="teamVideoTitle" lang="en">About the Team</h3>
+            <p data-i18n="aboutTeamDesc">El equipo de MindCluster comparte sus aprendizajes durante el desarrollo de SafeDiary.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -493,7 +477,6 @@
 
   <!-- El carrusel también funciona al abrir este HTML como archivo local. -->
   <script defer src="assets/js/components/mockups.js"></script>
-  <script defer src="assets/js/components/videos.js"></script>
   <!-- Main JavaScript App Entry (ES Module) -->
   <script type="module" src="assets/js/app.js"></script>
 </body>
